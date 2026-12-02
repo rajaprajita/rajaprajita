@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 # Hey there! I'm Aprajita Raj 👋
 
@@ -7,12 +8,6 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&pause=1000&color=9B7EDE&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Exploring+AI+%26+Data+Science;Building+Projects+and+Learning;Turning+Ideas+into+Impactful+Technology" alt="Typing SVG" />
 
 <br/>
-
-<a href="https://github.com/rajaprajita">
-<img src="https://komarev.com/ghpvc/?username=rajaprajita&label=Profile%20Views&color=8A63D2&style=flat" alt="Profile Views"/>
-</a>
-
-<br/><br/>
 
 *"Curious by nature, driven by learning, and passionate about turning ideas into impactful technology."*
 
