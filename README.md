@@ -1,89 +1,94 @@
+ <div align="center">
 
-<!-- =============== HEADER =============== -->
+# Hey there! I'm Aprajita Raj 👋
 
-<h1 align="center">Hey there! I'm Aprajita Raj👋</h1>
+### Computer Science & Engineering (Data Science) Student | KIIT University
 
-<h3 align="center">
-  Computer Science & Engineering (Data Science) Student | KIIT University
-</h3>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=22&pause=1000&color=9B7EDE&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;Exploring+AI+%26+Data+Science;Building+Projects+and+Learning;Turning+Ideas+into+Impactful+Technology" alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer+%F0%9F%92%BB;Exploring+Data+Science+%26+AI+%F0%9F%A4%96;Building+Projects+That+Solve+Real+Problems+%F0%9F%9A%80;Learning+Something+New+Every+Day+%E2%9C%A8" alt="Typing SVG" />
-</p>
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/KIIT%20University-Bhubaneswar-4169E1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Class%20of-2028-8957E5?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Open%20To-Internships-238636?style=for-the-badge" />
-</p>
+<a href="https://github.com/rajaprajita">
+<img src="https://komarev.com/ghpvc/?username=rajaprajita&label=Profile%20Views&color=8A63D2&style=flat" alt="Profile Views"/>
+</a>
 
-<p align="center">
-  <em>"Curious by nature, driven by learning, and passionate about turning ideas into impactful technology."</em>
-</p>
+<br/><br/>
+
+*"Curious by nature, driven by learning, and passionate about turning ideas into impactful technology."*
+
+</div>
 
 ---
 
 ## 👩🏻‍💻 About Me
 
-Hello! I'm **Aprajita**, an undergraduate Computer Science Engineering student specializing in Data Science at **KIIT University**.
+Hello! I'm Aprajita, an undergraduate Computer Science Engineering student specializing in Data Science at **KIIT University**.
 
-I'm passionate about technology, problem-solving, and building applications that solve real-world problems.
+I'm passionate about technology, problem-solving, and building applications that solve real-world problems. I enjoy exploring different areas of computer science and turning theoretical knowledge into practical experience.
 
 - 🎓 B.Tech CSE (Data Science), KIIT University (2024–2028).
 - 💻 Interested in Software Development, Artificial Intelligence and Data Science.
 - 🧠 Strengthening my foundation in Data Structures & Algorithms.
 - 📊 Exploring Data Analytics, statistical analysis and financial data.
-- 🌊 Building **Oceanify**, an AI-powered college assistant.
+- 🌊 Building Oceanify, an AI-powered college assistant.
 - ☁️ Exploring Google Cloud, BigQuery and modern AI technologies.
 - 🚀 Always looking for opportunities to learn, collaborate and build.
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
-### 💻 Programming Languages
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,js" />
-</p>
-
-### 🌐 Web Development
+**💻 Programming Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,spring" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
 </p>
 
-### 🗄️ Databases & Cloud
+**🌐 Web Development & Backend**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,gcp" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
 </p>
 
-### ⚙️ Tools
+**🗄️ Databases & Cloud**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+<img src="https://img.shields.io/badge/BigQuery-669DF6?style=for-the-badge&logo=googlebigquery&logoColor=white"/>
 </p>
 
-### 📚 Currently Exploring
+**⚙️ Tools**
 
-- Data Analytics & Statistical Modeling
-- Google Cloud Platform & BigQuery
-- Generative AI and Retrieval-Augmented Generation (RAG)
-- Machine Learning fundamentals
-- Advanced DSA and problem-solving
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white"/>
+</p>
+
+---
+
+## 📚 Currently Exploring
+
+- 📊 Data Analytics & Statistical Modeling
+- ☁️ Google Cloud Platform & BigQuery
+- 🤖 Generative AI and Retrieval-Augmented Generation (RAG)
+- 🧠 Machine Learning Fundamentals
+- 🧩 Advanced DSA and Problem-Solving
+- 🔍 Natural Language Processing
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🌊 1. Oceanify — AI-Powered College Assistant
-
-<p>
-  <a href="https://github.com/rajaprajita/Oceanify">
-    <img src="https://img.shields.io/badge/Explore%20Project-Oceanify-1677FF?style=for-the-badge&logo=github" />
-  </a>
-</p>
 
 A full-stack college assistant designed to make student information and campus resources easier to access.
 
@@ -96,40 +101,60 @@ A full-stack college assistant designed to make student information and campus r
 
 **Tech Stack:** Java · Spring Boot · React · MongoDB
 
-### 📊 2. JPMorgan Transaction Risk Analysis
+🔗 [Explore Oceanify](https://github.com/rajaprajita/Oceanify)
 
-<p>
-  <a href="https://github.com/rajaprajita/JPMorgan-Transaction-Risk-Analysis">
-    <img src="https://img.shields.io/badge/Explore%20Project-Transaction%20Analysis-8957E5?style=for-the-badge&logo=github" />
-  </a>
-</p>
+### 📊 2. JPMorgan Transaction Risk Analysis
 
 A financial data-analysis project focused on exploring transaction data and identifying potential patterns and anomalies.
 
 **Areas Explored:**
 - Data cleaning and preprocessing.
+- Exploratory data analysis.
 - Customer segmentation.
 - Anomaly detection.
 - Statistical analysis and hypothesis testing.
 
 **Tech Stack:** Python · Data Analytics · Statistical Analysis
 
+🔗 [Explore Project](https://github.com/rajaprajita/JPMorgan-Transaction-Risk-Analysis)
+
+### 🎤 3. TED Speech Classification
+
+An NLP-focused project exploring TED speech transcripts and text classification.
+
+**Work in Progress:**
+- Dataset exploration and preprocessing.
+- Transcript cleaning and text processing.
+- Exploratory data analysis.
+- Developing a text-classification workflow.
+
+**Tech Stack:** Python · Pandas · NLP · Jupyter Notebook
+
+🔗 [Explore TED Speech Classification](https://github.com/rajaprajita/TED-Speech-Classification)
+
+### ☕ 4. EchoLang
+
+A Java-based project currently under development, focused on programming concepts and software development.
+
+**Tech Stack:** Java · Maven
+
+🔗 [Explore EchoLang](https://github.com/rajaprajita/EchoLang)
+
 ---
 
 ## 📈 My GitHub Journey
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rajaprajita&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajaprajita&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=rajaprajita&theme=tokyonight&hide_border=true" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=rajaprajita&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rajaprajita&theme=tokyo-night&hide_border=true" width="100%" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajaprajita&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=rajaprajita&theme=tokyonight&hide_border=true" />
+
+</div>
 
 ---
 
@@ -147,21 +172,22 @@ I believe learning doesn't stop with academics.
 
 ## 🤝 Let's Connect!
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aprajita-raj-580342322">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/rajaprajita">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
-<p align="center">
-  <em>Always open to learning, connecting and building something amazing together!</em>
-</p>
+<a href="https://www.linkedin.com/in/aprajita-raj-580342322/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-<h3 align="center">✨ Thanks for visiting my corner of GitHub! ✨</h3>
+<a href="https://github.com/rajaprajita">
+<img src="https://img.shields.io/badge/GitHub-Follow%20me-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:8957E5&height=100&section=footer" width="100%" />
-</p>
+<br/><br/>
+
+**Always open to learning, connecting and building something amazing together!**
+
+### ✨ Thanks for visiting my corner of GitHub! ✨
+
+*Keep learning. Keep building. Keep growing.*
+
+</div>
